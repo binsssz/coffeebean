@@ -1,0 +1,610 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+
+/* ============================================================
+   COFFEE BEAN - style.css
+   Colors: #96746b  #312a26  #c7a17a  #19100F  #f2f2f2  #fff
+   Fonts:  Oswald (headings, brand, buttons)
+           Raleway (body, paragraphs, labels)
+   NOTE: Image paths in this file are relative to the css/ folder,
+         so they start with ../images/
+   ============================================================ */
+
+
+/* ---------- RESET / BASE ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    color: #312a26;
+    background-color: #fff;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+img {
+    display: block;
+}
+
+/* Centered content wrapper */
+.wrapper {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Clearfix helper (used on empty divs after floated content) */
+.clear {
+    clear: both;
+}
+
+/* Space above each major section */
+.section-top {
+    padding-top: 60px;
+}
+
+
+/* ---------- 1. NAVIGATION BAR ---------- */
+.navbar {
+    background-color: #fff;
+    padding: 20px 0;
+}
+
+.brand {
+    float: left;
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #96746b;
+}
+
+.nav-links {
+    float: right;
+}
+
+.nav-links li {
+    float: left;
+    margin-left: 25px;
+}
+
+.nav-links li a {
+    display: block;
+    padding-top: 8px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #312a26;
+}
+
+
+/* ---------- 2. HERO BANNER ---------- */
+.hero {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    /* Banner background */
+    background-color: #19100F;
+    background-image: url('images/banner-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.hero-text {
+    position: absolute;
+    top: 35%;
+    left: 7.5%;
+}
+
+.hero-text h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 60px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-text h1 span.hero-gold {
+    color: #c7a17a;
+}
+
+.hero-text h1 span.hero-brown {
+    color: #96746b;
+}
+
+.hero-text p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* Dark button ("Learn More") */
+.btn-dark {
+    display: inline-block;
+    background-color: #312a26;
+    color: #fff;
+    padding: 15px 25px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* ---------- 3 & 7. PROMO CARDS ---------- */
+.promo-card {
+    float: left;
+    width: 48.5%;
+    height: 350px;
+    position: relative;
+    margin-bottom: 25px;
+    background-color: #312a26;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+/* First card of every row gets the right margin (gap between columns) */
+.promo-card-left {
+    margin-right: 3%;
+}
+
+/* Promotional card images */
+.card-1 {
+    background-image: url('images/ads-img1.jpg');
+}
+
+.card-2 {
+    background-color: #19100F;
+    background-image: url('images/ads-img2.jpg');
+}
+
+.card-3 {
+    background-color: #19100F;
+    background-image: url('images/ads-img3.jpg');
+}
+
+.card-4 {
+    background-image: url('images/ads-img4.jpg');
+}
+
+.card-5 {
+    background-image: url('images/ads-img5.jpg');
+}
+
+.card-6 {
+    background-color: #19100F;
+    background-image: url('images/ads-img6.jpg');
+}
+
+.promo-text {
+    position: absolute;
+    top: 35%;
+    left: 8%;
+    color: #fff;
+    text-shadow: 2px 2px 4px #312a26;
+}
+
+.promo-text h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.promo-text a {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: underline;
+    color: #fff;
+}
+
+
+/* ---------- SECTION HEADERS (centered) ---------- */
+.section-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-header .subtitle {
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-style: italic;
+    color: #c7a17a;
+}
+
+.section-header h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #312a26;
+    margin-top: 5px;
+}
+
+/* Accent divider bar under the heading */
+.divider {
+    width: 25%;
+    height: 2px;
+    background-color: #c7a17a;
+    margin: 15px auto;
+}
+
+
+/* ---------- 4 & 6. PRODUCT CARDS ---------- */
+.product {
+    float: left;
+    width: 23.5%;
+    margin-right: 2%;
+    margin-bottom: 25px;
+}
+
+/* 4th card in a row has no right margin */
+.product-last {
+    margin-right: 0;
+}
+
+/* Merchandise and sale images */
+.product img {
+    width: 100%;
+    height: 260px;
+    background-color: #f2f2f2;
+    object-fit: contain;
+}
+
+.product-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #312a26;
+    margin-top: 12px;
+}
+
+.stars {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #c7a17a;
+    margin-top: 3px;
+}
+
+.price {
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    color: #312a26;
+    margin-top: 3px;
+}
+
+
+/* ---------- 5. MEMBER'S DISCOUNT BANNER ---------- */
+.discount-banner {
+    height: 350px;
+    position: relative;
+    background-color: #312a26;
+    background-image: url('images/discount-img.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.discount-text {
+    position: absolute;
+    top: 33%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+}
+
+.discount-subtitle {
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-style: italic;
+    color: #fff;
+    text-shadow: 2px 2px 4px #312a26;
+}
+
+.discount-text h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 2px 2px 4px #312a26;
+    margin-top: 5px;
+}
+
+/* Light translucent button ("View Products") */
+.btn-light {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #312a26;
+    padding: 15px 25px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* ---------- 8. RESERVATION FORM ---------- */
+.form-panel {
+    float: left;
+    width: 48.5%;
+    height: 640px; /* same height on both panels so they line up; adjust if you add fields */
+    background-color: #f2f2f2;
+    padding: 25px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+.form-panel-left {
+    margin-right: 3%;
+}
+
+.form-panel label {
+    display: block;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #312a26;
+    margin-bottom: 6px;
+}
+
+/* Text inputs, email, number, date, select and textarea */
+.field {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #312a26;
+    background-color: #fff;
+    border: 1px solid #fff;
+    border-radius: 3px;
+}
+
+.form-center-label {
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #312a26;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+/* Radio buttons row */
+.radio-row {
+    text-align: center;
+}
+
+.form-panel label.radio-label {
+    display: inline-block;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* Payment block */
+.payment-title {
+    margin-bottom: 5px;
+}
+
+/* Accepted payment cards */
+.payment-img {
+    width: 120px;
+    height: 22px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #fff;
+}
+
+.payment-note {
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #312a26;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+/* Checkbox row */
+.terms-row {
+    margin-bottom: 10px;
+}
+
+.form-panel label.terms-label {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* Submit button */
+.send-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #c7a17a;
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 3px;
+}
+
+
+/* ---------- 9. FOOTER ---------- */
+.main-footer {
+    background-color: #19100F;
+    background-image: url('images/footer-img.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: #fff;
+    padding-bottom: 40px;
+    margin-top: 60px;
+}
+
+.footer-col {
+    float: left;
+    width: 23.5%;
+    margin-right: 2%;
+}
+
+.footer-col-last {
+    margin-right: 0;
+}
+
+.main-footer h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* Opening hours table */
+.hours-table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #fff;
+}
+
+.hours-table th {
+    text-align: left;
+    font-weight: 700;
+    padding: 3px 8px 3px 0;
+}
+
+.hours-table td {
+    text-align: left;
+    padding: 3px 8px 3px 0;
+}
+
+/* Latest posts */
+.post {
+    margin-bottom: 12px;
+}
+
+.post-title {
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.post-date {
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #c7a17a;
+}
+
+/* Contact / locations text */
+.footer-info {
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #c7a17a;
+    margin-bottom: 6px;
+}
+
+.location-name {
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.main-footer h4.footer-subheading {
+    margin-top: 25px;
+}
+
+/* Search box */
+.search-input {
+    display: inline-block;
+    width: 58%;
+    height: 36px;
+    padding: 8px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    background-color: #fff;
+    border: 1px solid #fff;
+}
+
+.search-btn {
+    display: inline-block;
+    height: 36px;
+    padding: 8px 12px;
+    background-color: #c7a17a;
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    border: none;
+}
+
+
+/* ---------- SUB-FOOTER ---------- */
+.sub-footer {
+    background-color: #19100F;
+    color: #fff;
+    padding: 15px 0;
+    border-top: 1px solid #312a26;
+}
+
+.sub-left {
+    float: left;
+    width: 33%;
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.sub-center {
+    float: left;
+    width: 34%;
+    text-align: center;
+}
+
+/* IMAGES GO HERE: images/icon-fb.png, images/icon-ig.png, images/icon-tw.png */
+.social-icon {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    margin: 0 4px;
+    background-color: #312a26;
+    border-radius: 50%;
+}
+
+.sub-center a {
+    display: inline-block;
+}
+
+.sub-right {
+    float: left;
+    width: 33%;
+    text-align: right;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #fff;
+}

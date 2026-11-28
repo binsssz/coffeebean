@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Bean</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         1. NAVIGATION BAR
+         ============================================================ -->
+    <div class="navbar">
+        <div class="wrapper">
+            <div class="brand">COFFEE BEAN</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#merchandise">Merchandise</a></li>
+                <li><a href="#discount">Discount</a></li>
+                <li><a href="#sale">On Sale</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+            </ul>
+            <div class="clear"></div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         2. HERO BANNER
+         Background: images/banner-bg.jpg (set in style.css, .hero)
+         ============================================================ -->
+    <div class="hero" id="home">
+        <div class="hero-text">
+            <h1><span class="hero-gold">UNIQUELY</span> <span class="hero-brown">FRESH TASTE</span></h1>
+            <p>Try our tasty coffee bean, produced with unique taste.</p>
+            <a href="#merchandise" class="btn-dark">Learn More</a>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         3. PROMO CARDS ROW 1 (2 columns)
+         Images: images/ads-img1.jpg and images/ads-img2.jpg
+         (set in style.css, .card-1 and .card-2)
+         ============================================================ -->
+    <div class="wrapper section-top">
+
+        <div class="promo-card promo-card-left card-1">
+            <div class="promo-text">
+                <h2>SEASONAL COFFEE FLAVOURS</h2>
+                <a href="#">READ MORE</a>
+            </div>
+        </div>
+
+        <div class="promo-card card-2">
+            <div class="promo-text">
+                <h2>COFFEE BUNDLE PACKAGES</h2>
+                <a href="#">READ MORE</a>
+            </div>
+        </div>
+
+        <div class="clear"></div>
+    </div>
+
+    <!-- ============================================================
+         4. COFFEE HOUSE MERCHANDISE (8 products, 2 rows of 4)
+         Images: images/merch-img1.jpg ... images/merch-img8.jpg
+         ============================================================ -->
+    <div class="wrapper section-top" id="merchandise">
+
+        <div class="section-header">
+            <p class="subtitle">What happens here</p>
+            <h2>COFFEE HOUSE MERCHANDISE</h2>
+            <div class="divider"></div>
+        </div>
+
+        <!-- Row 1 -->
+        <div class="product">
+            <img src="images/merch-img1.jpg" alt="Arabica - Extra Course">
+            <h3 class="product-name">Arabica - Extra Course</h3>
+            <p class="stars">*****</p>
+            <p class="price">$70.00</p>
+        </div>
+
+        <div class="product">
+            <img src="images/merch-img2.jpg" alt="Arabica - Fine Grind">
+            <h3 class="product-name">Arabica - Fine Grind</h3>
+            <p class="stars">*****</p>
+            <p class="price">$70.00</p>
+        </div>
+
+        <div class="product">
+            <img src="images/merch-img3.jpg" alt="French Vanilla">
+            <h3 class="product-name">French Vanilla</h3>
+            <p class="stars">*****</p>
+            <p class="price">$80.00</p>
+        </div>
+
+        <div class="product product-last">
+            <img src="images/merch-img4.jpg" alt="Deluxe Chocolate">
+            <h3 class="product-name">Deluxe Chocolate</h3>
+            <p class="stars">*****</p>
+            <p class="price">$100.00</p>
+        </div>
+
+        <div class="clear"></div>
+
+        <!-- Row 2 -->
+        <div class="product">
+            <img src="images/merch-img5.jpg" alt="Original Beans">
+            <h3 class="product-name">Original Beans</h3>
+            <p class="stars">*****</p>
+            <p class="price">$100.00</p>
+        </div>
+
+        <div class="product">
+            <img src="images/merch-img6.jpg" alt="Paper Pouch">
+            <h3 class="product-name">Paper Pouch</h3>
+            <p class="stars">*****</p>
+            <p class="price">$71.00</p>
+        </div>
+
+        <div class="product">
+            <img src="images/merch-img7.jpg" alt="Freshly Picked">
+            <h3 class="product-name">Freshly Picked</h3>
+            <p class="stars">*****</p>
+            <p class="price">$71.00</p>
+        </div>
+
+        <div class="product product-last">
+            <img src="images/merch-img8.jpg" alt="Mug">
+            <h3 class="product-name">Mug</h3>
+            <p class="stars">*****</p>
+            <p class="price">$25.00</p>
+        </div>
+
+        <div class="clear"></div>
+    </div>
+
+    <!-- ============================================================
+         5. MEMBER'S DISCOUNT BANNER
+         Background: images/discount-img.jpg (set in style.css, .discount-banner)
+         ============================================================ -->
+    <div class="wrapper section-top" id="discount">
+        <div class="discount-banner">
+            <div class="discount-text">
+                <p class="discount-subtitle">We brew them fresh daily</p>
+                <h2>MEMBER'S DISCOUNTS UP TO 40%</h2>
+                <a href="#sale" class="btn-light">View Products</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         6. MERCHANDISE SALE (4 products, 1 row)
+         Images: images/merch-img9.jpg ... images/merch-img12.jpg
+         ============================================================ -->
+    <div class="wrapper section-top" id="sale">
+
+        <div class="section-header">
+            <p class="subtitle">What happens here</p>
+            <h2>MERCHANDISE SALE</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="product">
+            <img src="images/merch-img9.jpg" alt="Arabica with cup">
+            <h3 class="product-name">Arabica with cup</h3>
+            <p class="stars">*****</p>
+            <p class="price">$90.00</p>
+        </div>
+
+        <div class="product">
+            <img src="images/merch-img10.jpg" alt="Double Arabica">
+            <h3 class="product-name">Double Arabica</h3>
+            <p class="stars">*****</p>
+            <p class="price">$120.00</p>
+        </div>
+
+        <div class="product">
+            <img src="images/merch-img11.jpg" alt="Paper Pouch">
+            <h3 class="product-name">Paper Pouch</h3>
+            <p class="stars">*****</p>
+            <p class="price">$100.00</p>
+        </div>
+
+        <div class="product product-last">
+            <img src="images/merch-img12.jpg" alt="Double Mug">
+            <h3 class="product-name">Double Mug</h3>
+            <p class="stars">*****</p>
+            <p class="price">$40.00</p>
+        </div>
+
+        <div class="clear"></div>
+    </div>
+
+    <!-- ============================================================
+         7. PROMO CARDS ROW 2 (2x2 grid)
+         Images: images/ads-img3.jpg ... images/ads-img6.jpg
+         (set in style.css, .card-3 ... .card-6)
+         ============================================================ -->
+    <div class="wrapper section-top">
+
+        <!-- Top row -->
+        <div class="promo-card promo-card-left card-3">
+            <div class="promo-text">
+                <h2>COFFEE BEAN VARIETIES</h2>
+                <a href="#">READ MORE</a>
+            </div>
+        </div>
+
+        <div class="promo-card card-4">
+            <div class="promo-text">
+                <h2>OUR BARISTA'S FAVORITE</h2>
+                <a href="#">READ MORE</a>
+            </div>
+        </div>
+
+        <div class="clear"></div>
+
+        <!-- Bottom row -->
+        <div class="promo-card promo-card-left card-5">
+            <div class="promo-text">
+                <h2>THE COFFEE - BEST SELLERS</h2>
+                <a href="#">READ MORE</a>
+            </div>
+        </div>
+
+        <div class="promo-card card-6">
+            <div class="promo-text">
+                <h2>MORE THAN JUST THE COFFEE</h2>
+                <a href="#">READ MORE</a>
+            </div>
+        </div>
+
+        <div class="clear"></div>
+    </div>
+
+    <!-- ============================================================
+         8. RESERVATION FORM
+         ============================================================ -->
+    <div class="wrapper section-top" id="reservation">
+
+        <div class="section-header">
+            <h2>RESERVATION FORM</h2>
+            <div class="divider"></div>
+        </div>
+
+        <form action="#" method="post">
+
+            <!-- LEFT PANEL -->
+            <div class="form-panel form-panel-left">
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" class="field" placeholder="Last Name, First Name">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="field" placeholder="mail@mail.com">
+
+                <label for="phone">Phone Number</label>
+                <input type="number" id="phone" class="field" placeholder="(+63) 912345678">
+
+                <p class="form-center-label">Reservation Details</p>
+
+                <label for="guests">Number of Guest</label>
+                <select id="guests" class="field">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="more">more than 4</option>
+                </select>
+
+                <label for="date">Reservation Date</label>
+                <input type="date" id="date" class="field">
+
+                <p class="form-center-label">Reservation Time</p>
+                <div class="radio-row">
+                    <label class="radio-label"><input type="radio" name="time" value="morning"> Morning</label>
+                    <label class="radio-label"><input type="radio" name="time" value="afternoon"> Afternoon</label>
+                    <label class="radio-label"><input type="radio" name="time" value="night"> Night</label>
+                </div>
+
+            </div>
+
+            <!-- RIGHT PANEL -->
+            <div class="form-panel">
+
+                <label for="request">Additional Request</label>
+                <textarea id="request" class="field" rows="8"></textarea>
+
+                <p class="form-center-label payment-title">PAYMENT</p>
+                <img src="images/reservation-cards.png" alt="Accepted payment cards" class="payment-img">
+                <p class="payment-note">Payment Accepted Cards</p>
+
+                <label for="cardname">Full Name</label>
+                <input type="text" id="cardname" class="field" placeholder="John Doe">
+
+                <label for="cardnumber">Credit Card Number</label>
+                <input type="number" id="cardnumber" class="field" placeholder="1234567890">
+
+                <div class="terms-row">
+                    <label class="terms-label"><input type="checkbox" name="terms"> I agree in the terms and conditions.</label>
+                </div>
+
+                <button type="submit" class="send-btn">SEND</button>
+
+            </div>
+
+            <div class="clear"></div>
+        </form>
+    </div>
+
+    <!-- ============================================================
+         9. FOOTER
+         Background: images/footer-img.jpg (set in style.css, .main-footer)
+         ============================================================ -->
+    <div class="main-footer section-top">
+        <div class="wrapper">
+
+            <!-- Column 1: Opening Hours -->
+            <div class="footer-col">
+                <h4>OPENING HOURS</h4>
+                <table class="hours-table">
+                    <tr>
+                        <th>Day</th>
+                        <th></th>
+                        <th>Availability</th>
+                    </tr>
+                    <tr>
+                        <td>Monday</td>
+                        <td>..........</td>
+                        <td>Closed</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>..........</td>
+                        <td>09:00-22:00</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>..........</td>
+                        <td>Closed</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>..........</td>
+                        <td>09:00-22:00</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>..........</td>
+                        <td>09:00-22:00</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>..........</td>
+                        <td>09:00-22:00</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>..........</td>
+                        <td>09:00-22:00</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Column 2: Latest Post -->
+            <div class="footer-col">
+                <h4>LATEST POST</h4>
+                <div class="post">
+                    <p class="post-title">Expand your mind, Change Everything</p>
+                    <p class="post-date">14.02.2017</p>
+                </div>
+                <div class="post">
+                    <p class="post-title">Places to get lost</p>
+                    <p class="post-date">14.02.2017</p>
+                </div>
+                <div class="post">
+                    <p class="post-title">Lewis Howes</p>
+                    <p class="post-date">14.02.2017</p>
+                </div>
+                <div class="post">
+                    <p class="post-title">Elevate your Expectation</p>
+                    <p class="post-date">14.02.2017</p>
+                </div>
+            </div>
+
+            <!-- Column 3: Contact Us -->
+            <div class="footer-col">
+                <h4>CONTACT US</h4>
+                <p class="footer-info">info@coffeebean.com</p>
+                <p class="footer-info">1-444-123-4559</p>
+                <p class="footer-info">Raymond Boulevard 224, New York</p>
+
+                <h4 class="footer-subheading">THE LAST STANDARD POST</h4>
+                <input type="text" class="search-input">
+                <button type="button" class="search-btn">SEARCH</button>
+            </div>
+
+            <!-- Column 4: Other Locations -->
+            <div class="footer-col footer-col-last">
+                <h4>OTHER LOCATIONS</h4>
+                <p class="location-name">Coffee Bean Philippines</p>
+                <p class="footer-info">1234 IT Park, Cebu City</p>
+                <p class="location-name">Coffee Bean Tokyo</p>
+                <p class="footer-info">1234 Business Park, Tokyo Japan</p>
+            </div>
+
+            <div class="clear"></div>
+        </div>
+    </div>
+
+    <!-- SUB-FOOTER -->
+    <div class="sub-footer">
+        <div class="wrapper">
+
+            <div class="sub-left">COFFEE BEAN</div>
+
+            <div class="sub-center">
+                <a href="#"><img src="images/icon-fb.png" alt="Facebook" class="social-icon"></a>
+                <a href="#"><img src="images/icon-ig.png" alt="Instagram" class="social-icon"></a>
+                <a href="#"><img src="images/icon-tw.png" alt="Twitter" class="social-icon"></a>
+            </div>
+
+            <div class="sub-right">&copy; 2021 | Kredo IT Abroad</div>
+
+            <div class="clear"></div>
+        </div>
+    </div>
+
+</body>
+</html>
