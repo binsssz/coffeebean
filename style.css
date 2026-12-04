@@ -1,16 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
 
-/* ============================================================
-   COFFEE BEAN - style.css
-   Colors: #96746b  #312a26  #c7a17a  #19100F  #f2f2f2  #fff
-   Fonts:  Oswald (headings, brand, buttons)
-           Raleway (body, paragraphs, labels)
-   NOTE: Image paths in this file are relative to the css/ folder,
-         so they start with ../images/
-   ============================================================ */
-
-
-/* ---------- RESET / BASE ---------- */
 * {
     margin: 0;
     padding: 0;
@@ -43,7 +32,7 @@ img {
     margin-right: auto;
 }
 
-/* Clearfix helper (used on empty divs after floated content) */
+/*(used on empty divs after floated content) */
 .clear {
     clear: both;
 }
@@ -58,6 +47,11 @@ img {
 .navbar {
     background-color: #fff;
     padding: 20px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
 }
 
 .brand {
@@ -156,7 +150,6 @@ img {
     background-position: center center;
 }
 
-/* First card of every row gets the right margin (gap between columns) */
 .promo-card-left {
     margin-right: 3%;
 }
